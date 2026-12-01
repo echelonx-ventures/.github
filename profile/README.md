@@ -6,12 +6,12 @@ Echelonx Ventures builds software products for commerce, finance, social impact,
 
 | Project | Domain | What makes it stand out | Status |
 |---|---|---|---|
-| [Financial Model Toolkit](https://github.com/echelonx-ventures/financials) | Finance & fintech | Builds three-statement, DCF, LBO, M&A and budget models from YAML files, with Excel export and 68 test files | Usable, 100% |
-| [OmniMark](https://github.com/echelonx-ventures/SEO) | Marketing & agency SaaS | Runs a whole marketing agency in one multi-tenant app: CRM, delivery, timesheets, invoicing, with plans and feature gates per workspace | Usable, 95% |
-| [LightShop](https://github.com/echelonx-ventures/lightshop) | Commerce & marketplace | One codebase becomes a B2C, B2B or marketplace store through configuration alone | Usable, 95% |
-| [StarPath Astrology](https://github.com/echelonx-ventures/Astro) | Astrology & consumer | AI readings with a switchable AI provider (Ollama, Anthropic, Gemini), plus Stripe subscriptions and Google sign-in | Usable, 95% |
-| [Universal Organiser](https://github.com/echelonx-ventures/Universal-Organiser) | Productivity & files | Private by design: encrypted file index on your own machines, English and Hindi UI, every tidy-up previewed and undoable | Usable, 90% |
-| [NGO Platform (Vashundhara Foundation)](https://github.com/echelonx-ventures/vashundhara_Foundation) | Social impact (NGO) | One platform hosts many NGOs, each with its own site, donations with receipts, donor CRM, volunteers and beneficiaries | In progress, 85% |
+| [LightShop](https://github.com/echelonx-ventures/white-label-commerce-platform) | Commerce & marketplace | One codebase becomes a B2C, B2B or marketplace store through configuration alone | Usable, 95% |
+| [Universal Organiser](https://github.com/echelonx-ventures/private-file-organiser) | Productivity & files | Private by design: encrypted file index on your own machines, English and Hindi UI, every tidy-up previewed and undoable | Usable, 90% |
+| [Financial Model Toolkit](https://github.com/echelonx-ventures/financial-modelling-toolkit) | Finance & fintech | Builds three-statement, DCF, LBO, M&A and budget models from YAML files, with Excel export and 68 test files | Usable, 90% |
+| [OmniMark](https://github.com/echelonx-ventures/agency-management-platform) | Marketing & agency SaaS | Runs a whole marketing agency in one multi-tenant app: CRM, delivery, timesheets, invoicing, with plans and feature gates per workspace | Usable, 85% |
+| [NGO Platform (Vashundhara Foundation)](https://github.com/echelonx-ventures/ngo-management-platform) | Social impact (NGO) | One platform hosts many NGOs, each with its own site, donations with receipts, donor CRM, volunteers and beneficiaries | In progress, 85% |
+| [StarPath Astrology](https://github.com/echelonx-ventures/astrology-ai-platform) | Astrology & consumer | AI readings with a switchable AI provider (Ollama, Anthropic, Gemini), plus Stripe subscriptions and Google sign-in | Usable, 85% |
 
 ## Tools and platform work
 
